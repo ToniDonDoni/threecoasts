@@ -1,5 +1,7 @@
 # Three Coasts
 
+[Open the mixer on GitHub Pages](https://tonidondoni.github.io/threecoasts/). The site updates automatically whenever changes reach `main`.
+
 A browser-based hip-hop mixer. Press **Play** and combine drums, bass, and melody from 15 artist-inspired presets. Try a whole preset with its preview button, or swap a single part while the mix plays. The browser synthesizes every beat. Track titles link to the original recordings.
 
 | Scene | Sounds to listen for | Featured artists |
